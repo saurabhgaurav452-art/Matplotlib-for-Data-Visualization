@@ -38,13 +38,13 @@ A collection of data visualization projects built using Python, NumPy, Pandas, a
 
 ![City](screenshots/revenue_by_city.png)
 
-Matplotlib for Data Analysts/
+Matplotlib-for-Data-Visualization/
 │
 ├── sales_data_visualization.py
 ├── sales_data.csv
+├── screenshots/
 ├── README.md
-└── screenshots/
-    └── revenue_by_category.png
+└── requirements.txt
 
 ## Output
 
